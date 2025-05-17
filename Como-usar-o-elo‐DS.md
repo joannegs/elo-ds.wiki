@@ -1,3 +1,21 @@
+# Como utilizar o `eloDS` (Design System) em projetos React
+
+Este guia documenta **passo a passo** como utilizar o design system `eloDS` em projetos React, separando os casos de uso para:
+
+- [x] Projetos React com **Next.js**
+- [x] Projetos **React puro** (sem Next.js)]
+
+## ✅ Requisitos prévios
+
+Antes de começar, certifique-se de que seu projeto possui:
+
+- `tailwindcss` instalado
+- `postcss` configurado
+
+Essas ferramentas são essenciais porque o `eloDS` é baseado em Tailwind CSS para os estilos utilitários e usa PostCSS para processar os arquivos CSS de forma compatível.
+
+---
+
 ## 🧩 Uso em projetos com Next.js
 
 ### 1. Instalação do projeto base
